@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment — never push this to GitHub
+venv/
+
+# PNG plots — generated at runtime, no need to push
+fraud_model/shap_global_importance.png
+fraud_model/shap_beeswarm.png
+fraud_model/shap_single_transaction.png
+
+# VS Code settings
+.vscode/
